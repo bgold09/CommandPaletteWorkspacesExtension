@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "WorkspacesExtension (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "WorkspacesExtension (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
